@@ -239,6 +239,18 @@ def main() -> int:
         errors.append(
             "Graduate Student Researchers must contain complete profiles for Lior Gabay, Julian Liu, Vedant Bhargava, and Yi-Chun “Nicky” Chou"
         )
+    undergraduate_group = next(
+        (group for group in people.get("groups", []) if group.get("id") == "undergraduate-researchers"),
+        {},
+    )
+    expected_leon = {
+        "name": "Leon Lee",
+        "role": "B.S. Materials Science and Engineering",
+        "image": "assets/leon-lee.jpg",
+        "bio": "I still have 3 baby teeth.",
+    }
+    if undergraduate_group.get("people") != [expected_leon]:
+        errors.append("Undergraduate Researchers must contain Leon Lee’s complete profile")
     expected_alumni = [{"name": "None", "degree": "—", "year": "—", "placement": "—"}]
     if people.get("alumni") != expected_alumni:
         errors.append("Alumni placeholder row must read None | — | — | —")

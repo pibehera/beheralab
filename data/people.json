@@ -91,9 +91,10 @@
       "heading": "Undergraduate Researchers",
       "people": [
         {
-          "name": "Undergraduate Researcher — Placeholder",
-          "role": "Undergraduate Researcher",
-          "education": ["B.S. candidate, UCLA"]
+          "name": "Leon Lee",
+          "role": "B.S. Materials Science and Engineering",
+          "image": "assets/leon-lee.jpg",
+          "bio": "I still have 3 baby teeth."
         }
       ]
     }
